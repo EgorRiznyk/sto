@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Автосервис - Ремонт автомобилей</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='45' fill='none' stroke='%23ff6b35' stroke-width='6'/><circle cx='50' cy='50' r='12' fill='%23ff6b35'/><line x1='50' y1='5' x2='50' y2='20' stroke='%23ff6b35' stroke-width='5' stroke-linecap='round'/><line x1='50' y1='80' x2='50' y2='95' stroke='%23ff6b35' stroke-width='5' stroke-linecap='round'/><line x1='5' y1='50' x2='20' y2='50' stroke='%23ff6b35' stroke-width='5' stroke-linecap='round'/><line x1='80' y1='50' x2='95' y2='50' stroke='%23ff6b35' stroke-width='5' stroke-linecap='round'/><line x1='18.2' y1='18.2' x2='28.3' y2='28.3' stroke='%23ff6b35' stroke-width='4' stroke-linecap='round'/><line x1='71.7' y1='71.7' x2='81.8' y2='81.8' stroke='%23ff6b35' stroke-width='4' stroke-linecap='round'/><line x1='18.2' y1='81.8' x2='28.3' y2='71.7' stroke='%23ff6b35' stroke-width='4' stroke-linecap='round'/><line x1='71.7' y1='28.3' x2='81.8' y2='18.2' stroke='%23ff6b35' stroke-width='4' stroke-linecap='round'/></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+=
+<div id="loader">
+    <div class="loader-ring"></div>
+</div>
+
+=
+<section class="hero" id="hero">
+    <div class="hero-bg">
+        <div class="gradient g1"></div>
+        <div class="gradient<!-- HERO -- g2"></div>
+    </div>
+    <div class="hero-content">
+        <div class="hero-badge">✦ Работаем с 2012 года</div>
+        <h1>Ремонт авто, <br><em>которому доверяют</em></h1>
+        <p>Диагностика, ремонт и обслуживание автомобилей любых марок. Прозрачные цены, гарантия на все работы.</p>
+        <div class="hero-buttons">
+            <a href="#contact" class="btn btn-primary">Записаться</a>
+            <a href="#services" class="btn btn-outline">Наши услуги</a>
+        </div>
+        <div class="hero-stats">
+            <div><strong><span class="stat-num" data-target="12" data-suffix="+">0</span></strong><span>Лет опыта</span></div>
+            <div><strong><span class="stat-num" data-target="3500" data-suffix="+">0</span></strong><span>Автомобилей</span></div>
+            <div><strong><span class="stat-num" data-target="100" data-suffix="%">0</span></strong><span>Довольных клиентов</span></div>
+        </div>
+    </div>
+</section>
+
+<section id="services">
+    <div class="section-label reveal">Что мы предлагаем</div>
+    <h2 class="section-title reveal">Услуги автосервиса</h2>
+    <p class="section-desc reveal">Полный спектр работ по ремонту и обслуживанию - от диагностики до капитального ремонта двигателя.</p>
+    <div class="services-grid">
+        <div class="service-card reveal">
+            <div class="service-img" style="background-image:url('https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=600&q=80')"></div>
+            <h3>Диагностика</h3>
+            <p>Компьютерная и механическая диагностика всех систем автомобиля. Выявление неисправностей на ранней стадии.</p>
+        </div>
+        <div class="service-card reveal">
+            <div class="service-img" style="background-image:url('https://images.unsplash.com/photo-1769218401807-5495675a2eb1?w=600&q=80')"></div>
+            <h3>Ходовая часть</h3>
+            <p>Ремонт и замена амортизаторов, рычагов, стоек, рулевых наконечников и других элементов подвески.</p>
+        </div>
+        <div class="service-card reveal">
+            <div class="service-img" style="background-image:url('https://images.unsplash.com/photo-1625047509248-ec889cbff17f?w=600&q=80')"></div>
+            <h3>Электрика</h3>
+            <p>Диагностика и ремонт электрооборудования: генератор, стартер, АКБ, проводка, блоки управления.</p>
+        </div>
+        <div class="service-card reveal">
+            <div class="service-img" style="background-image:url('https://images.unsplash.com/photo-1504222490345-c075b6008014?w=600&q=80')"></div>
+            <h3>Замена масла и жидкостей</h3>
+            <p>Замена моторного масла, трансмиссионной жидкости, антифриза, тормозной жидкости и фильтров.</p>
+        </div>
+        <div class="service-card reveal">
+            <div class="service-img" style="background-image:url('https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?w=600&q=80')"></div>
+            <h3>Двигатель</h3>
+            <p>Капитальный и текущий ремонт двигателей. Замена ГРМ, поршневой группы, головки блока цилиндров.</p>
+        </div>
+        <div class="service-card reveal">
+            <div class="service-img" style="background-image:url('https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=600&q=80')"></div>
+            <h3>Кондиционеры</h3>
+            <p>Заправка и диагностика автокондиционеров. Ремонт компрессоров и замена радиаторов кондиционера.</p>
+        </div>
+    </div>
+</section>
+
+
+<section id="about">
+    <div class="about-wrap">
+        <div class="about-image reveal">
+            <img src="https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?w=800&q=80" alt="Автосервис" style="width:100%;height:100%;object-fit:cover;display:block;">
+        </div>
+        <div class="about-text">
+            <div class="section-label reveal">О нас</div>
+            <h2 class="section-title reveal">Надёжный автосервис в Вашем городе</h2>
+            <p class="reveal">Наша команда - это опытные механики с многолетним стажем работы. Мы специализируемся на ремонте автомобилей европейских, азиатских и отечественных марок.</p>
+            <p class="reveal">Используем профессиональное оборудование и оригинальные запчасти. Даём гарантию на все виды работ до 2 лет.</p>
+            <ul class="about-features reveal">
+                <li>Опытные мастера</li>
+                <li>Профессиональное оборудование</li>
+                <li>Гарантия до 2 лет</li>
+                <li>Прозрачные цены</li>
+                <li>Оригинальные запчасти</li>
+                <li>Бесплатная диагностика</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+
+<section id="gallery">
+    <div class="section-label reveal">Галерея</div>
+    <h2 class="section-title reveal">Наши работы</h2>
+    <p class="section-desc reveal">Несколько примеров выполненных работ - от планового ТО до сложного ремонта.</p>
+    <div class="gallery-grid">
+        <div class="gallery-item reveal">
+            <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=800&q=80" alt="Диагностика авто" loading="lazy">
+            <div class="overlay"><span>Диагностика</span></div>
+        </div>
+        <div class="gallery-item reveal">
+            <img src="https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?w=600&q=80" alt="Ремонт двигателя" loading="lazy">
+            <div class="overlay"><span>Ремонт двигателя</span></div>
+        </div>
+        <div class="gallery-item reveal">
+            <img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=600&q=80" alt="Техническое обслуживание" loading="lazy">
+            <div class="overlay"><span>ТО</span></div>
+        </div>
+        <div class="gallery-item reveal">
+            <img src="https://images.unsplash.com/photo-1625047509248-ec889cbff17f?w=600&q=80" alt="Кузовной ремонт" loading="lazy">
+            <div class="overlay"><span>Кузовной ремонт</span></div>
+        </div>
+        <div class="gallery-item reveal">
+            <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=600&q=80" alt="Выхлопная система" loading="lazy">
+            <div class="overlay"><span>Выхлопная система</span></div>
+        </div>
+        <div class="gallery-item reveal">
+            <img src="https://images.unsplash.com/photo-1504222490345-c075b6008014?w=600&q=80" alt="Ходовая часть" loading="lazy">
+            <div class="overlay"><span>Ходовая часть</span></div>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="contact-wrap">
+        <div class="contact-info">
+            <div class="section-label reveal">Контакты</div>
+            <h2 class="section-title reveal">Свяжитесь с нами</h2>
+            <p class="section-desc reveal" style="margin-bottom: 0;">Запишитесь на ремонт или получите консультацию. Ответим в течение 30 минут.</p>
+            <div class="contact-item reveal">
+                <div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+                <div><h4>Адрес</h4><p>ул. Автомобильная, 15</p></div>
+            </div>
+            <div class="contact-item reveal"> 
+                <div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+                <div><h4>Телефон</h4><p><a href="tel:+37377869115" style="color:var(--text);text-decoration:none;">+373 77 869 115</a></p></div>
+            </div>
+            <div class="contact-item reveal">
+                <div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+                <div><h4>Email</h4><p>egor.riznykhh@gmail.com</p></div>
+            </div>
+            <div class="contact-item reveal">
+                <div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+                <div><h4>Режим работы</h4><p>Пн–Сб: 9:00-20:00, Вс: выходной</p></div>
+            </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+            <input type="text" placeholder="Ваше имя" required class="reveal">
+            <input type="tel" placeholder="Телефон" required class="reveal">
+            <input type="email" placeholder="Email" class="reveal">
+            <textarea placeholder="Опишите проблему..." class="reveal"></textarea>
+            <button type="submit" class="btn btn-primary reveal" style="align-self: flex-start;">Отправить</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 <strong>Автосервис</strong> - ремонт, которому доверяют.</p>
+</footer>
+
+<script>
+
+    window.addEventListener('load', () => {
+        document.getElementById('loader').classList.add('hidden');
+    });
+
+  
+    const revealEls = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver(
+        entries => {
+            entries.forEach(e => {
+                if (e.isIntersecting) e.target.classList.add('visible');
+            });
+        },
+        { threshold: .1, rootMargin: '0px 0px -40px 0px' }
+    );
+    revealEls.forEach(el => observer.observe(el));
+
+    
+    function animateCounters() {
+        const counters = document.querySelectorAll('.stat-num');
+        counters.forEach(counter => {
+            const target = +counter.dataset.target;
+            const suffix = counter.dataset.suffix || '';
+            const duration = 3000;
+            const step = Math.max(1, Math.floor(target / 120));
+            let current = 0;
+            const update = () => {
+                current += step;
+                if (current >= target) {
+                    counter.textContent = target.toLocaleString() + suffix;
+                    return;
+                }
+                counter.textContent = Math.floor(current).toLocaleString() + suffix;
+                requestAnimationFrame(update);
+            };
+            update();
+        });
+    }
+
+    const statsObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                animateCounters();
+                statsObserver.disconnect();
+            }
+        });
+    }, { threshold: 0.3 });
+    statsObserver.observe(document.querySelector('.hero-stats'));
+
+    
+    document.getElementById('contactForm').addEventListener('submit', e => {
+        e.preventDefault();
+        alert('Спасибо! Мы свяжемся с Вами в ближайшее время.');
+        e.target.reset();
+    });
+</script>
+</body>
+</html>
